@@ -11,7 +11,7 @@ project:
   role: "substantive-development"
   license: "Apache-2.0"
 classification:
-  arxiv: ["math.OC"]
+  arxiv: ["econ.TH", "math.OC"]
   msc2020: ["91A15"]
 sources:
   - title: "The 1,856-period equilibrium construction in Simon’s four-player quitting game"
@@ -59,10 +59,13 @@ fidelity:
     The included trajectory-law bridge verifies the resulting expectation
     formulas and the full-strategy interpretation using frozen game definitions.
 review:
-  status: "agent-reviewed"
+  status: "author-reviewed"
+  reviewers: ["Bo Cowgill"]
   notes: >-
+    Bo Cowgill reviewed the proof and formalized result as author.
     The concrete equilibrium theorem passed bounded Lean replays at both the
-    frozen 4.33.1 pin and the packaged 4.35.0 pin. An independent agent
-    checked the faithful encoding of all unilateral deviations and the
-    horizon quantifiers. Local Comparator accepted the exported statements. Con-ron and
-    Nanoda independently accepted the same Solution export. Independent human mathematical review has not been recorded.
+    frozen 4.33.1 pin and the packaged 4.35.0 pin. A supplementary automated
+    check during Lean formalization assessed the encoding of unilateral
+    deviations and horizon quantifiers. Local Comparator accepted the
+    exported statement, and con-ron and Nanoda accepted the Solution export.
+    No independent external human review is documented.
